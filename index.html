@@ -20,8 +20,11 @@
         }
     </script>
     <style>
+        html {
+            scroll-behavior: smooth;
+        }
         .hero-bg {
-            /* Usa a foto geral da academia (02.jpg) como fundo da primeira seção, com uma camada escura por cima para dar leitura ao texto */
+            /* Usa a foto geral da academia (02.jpg) como fundo */
             background-image: linear-gradient(rgba(10, 10, 10, 0.8), rgba(10, 10, 10, 0.95)), url('02.jpg');
             background-size: cover;
             background-position: center;
@@ -34,7 +37,7 @@
     <header class="fixed w-full top-0 z-50 bg-brandDark/95 backdrop-blur-sm border-b border-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center py-4">
             <div class="flex items-center">
-                <!-- Logo atualizada (03.png) -->
+                <!-- Logo -->
                 <img src="03.png" alt="Logo Solicin Academia" class="h-12 w-auto object-contain">
             </div>
             <nav class="hidden md:flex space-x-8">
@@ -44,7 +47,8 @@
                 <a href="#contato" class="text-white hover:text-brandYellow transition">Contato</a>
             </nav>
             <div>
-                <a href="https://linktr.ee/solicin.academia" target="_blank" class="bg-brandYellow text-black font-bold px-6 py-2 rounded-full hover:bg-yellow-300 transition shadow-[0_0_15px_rgba(253,224,71,0.3)]">
+                <!-- Botão alterado para o WhatsApp -->
+                <a href="https://api.whatsapp.com/send/?phone=5531984207528&text&type=phone_number&app_absent=0" target="_blank" class="bg-brandYellow text-black font-bold px-6 py-2 rounded-full hover:bg-yellow-300 transition shadow-[0_0_15px_rgba(253,224,71,0.3)]">
                     Matricule-se
                 </a>
             </div>
@@ -65,7 +69,7 @@
                     Proporcionamos saúde e auto-estima para todas as idades. Transforme seu corpo e sua mente com a gente!
                 </p>
                 <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-                    <a href="https://wa.me/553184207528" target="_blank" class="bg-brandYellow text-black font-bold text-lg px-8 py-4 rounded-full hover:bg-yellow-300 transition flex items-center justify-center gap-2">
+                    <a href="https://api.whatsapp.com/send/?phone=5531984207528&text&type=phone_number&app_absent=0" target="_blank" class="bg-brandYellow text-black font-bold text-lg px-8 py-4 rounded-full hover:bg-yellow-300 transition flex items-center justify-center gap-2">
                         <i class="fab fa-whatsapp text-2xl"></i> Fale Conosco
                     </a>
                     <a href="https://linktr.ee/solicin.academia" target="_blank" class="border border-brandYellow text-brandYellow font-bold text-lg px-8 py-4 rounded-full hover:bg-brandYellow hover:text-black transition flex items-center justify-center gap-2">
@@ -74,14 +78,38 @@
                 </div>
             </div>
             <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center">
-                <!-- Logo atualizada atuando como imagem principal da primeira dobra (03.png) -->
+                <!-- Logo -->
                 <img src="03.png" alt="Rinoceronte Solicin" class="w-2/3 md:w-3/4 opacity-80 drop-shadow-2xl">
             </div>
         </div>
     </section>
 
+    <!-- SEÇÃO SOBRE NÓS -->
+    <section id="sobre" class="py-20 bg-gray-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white uppercase mb-8">Muito mais que uma academia, <span class="text-brandYellow">o seu novo estilo de vida.</span></h2>
+            
+            <div class="space-y-6 text-gray-300 text-lg leading-relaxed text-left bg-black p-8 rounded-2xl border border-gray-800 shadow-xl">
+                <p>Bem-vindo à Solicin Academia. Nós nascemos com um propósito claro: ser o ambiente perfeito para você construir a sua melhor versão. Mais do que anilhas, halteres e equipamentos, somos um espaço dedicado a promover saúde, bem-estar e qualidade de vida para pessoas de todas as idades.</p>
+                
+                <h3 class="text-2xl font-bold text-white mt-8 mb-4 border-l-4 border-brandYellow pl-3">Nosso Propósito e Objetivos</h3>
+                <p>Nosso principal objetivo é proporcionar saúde e elevar a sua autoestima. Acreditamos profundamente que o cuidado com o corpo reflete de forma direta na saúde da mente. Por isso, nossa missão é entregar um ambiente acolhedor, motivador e focado em resultados, garantindo que você tenha todo o suporte necessário para transformar o seu corpo e a sua mente com a gente.</p>
+                
+                <h3 class="text-2xl font-bold text-white mt-8 mb-4 border-l-4 border-brandYellow pl-3">A Importância do Treino</h3>
+                <p>A prática regular de exercícios físicos vai muito além da estética. É sobre ter mais energia e disposição para o dia a dia, fortalecer o sistema imunológico, aliviar o estresse e construir uma mentalidade forte e resiliente — características que carregamos em nosso símbolo, o rinoceronte. Na Solicin, entendemos que o treino é um pilar fundamental para uma vida longa e saudável. Estar em um ambiente que te incentiva faz toda a diferença para que o exercício deixe de ser uma obrigação e se torne um hábito prazeroso.</p>
+                
+                <h3 class="text-2xl font-bold text-white mt-8 mb-4 border-l-4 border-brandYellow pl-3">Nosso Diferencial</h3>
+                <p>Sabemos que a consistência é a chave para o sucesso e que a sua rotina pode ser corrida. É por isso que nos orgulhamos de ser a única academia da região aberta de segunda a segunda. Aqui, o seu compromisso com a saúde não tem pausas aos finais de semana.</p>
+                
+                <div class="mt-10 p-6 bg-brandYellow/10 rounded-xl text-center">
+                    <p class="font-bold text-brandYellow text-xl">Não importa se você está começando agora ou se já é um atleta experiente: a Solicin é para você. Venha fazer parte da nossa família e dê o primeiro passo rumo à sua transformação!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- SEÇÃO ESTRUTURA E GALERIA -->
-    <section id="estrutura" class="py-20 bg-black">
+    <section id="estrutura" class="py-20 bg-black border-t border-gray-900">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
                 <h2 class="text-4xl font-bold text-white uppercase mb-4">Nossa <span class="text-brandYellow">Estrutura</span></h2>
@@ -89,19 +117,15 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-                <!-- Imagem 1: Halteres (04.jpg) -->
                 <div class="overflow-hidden rounded-lg group h-80">
                     <img src="04.jpg" alt="Área de Halteres" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
                 </div>
-                <!-- Imagem 2: Esteiras (06.jpg) -->
                 <div class="overflow-hidden rounded-lg group h-80">
                     <img src="06.jpg" alt="Esteiras" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
                 </div>
-                <!-- Imagem 3: Barra e Anilhas (01.jpg) -->
                 <div class="overflow-hidden rounded-lg group h-80">
                     <img src="01.jpg" alt="Barra de Supino" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
                 </div>
-                <!-- Imagem 4: Bikes de Spinning (05.jpg) -->
                 <div class="overflow-hidden rounded-lg group h-80">
                     <img src="05.jpg" alt="Bikes de Spinning" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500">
                 </div>
@@ -118,18 +142,19 @@
                     <h2 class="text-4xl font-bold text-white uppercase">Venha <span class="text-brandYellow">Treinar</span></h2>
                     <p class="text-gray-400 text-lg">Faça-nos uma visita e conheça nosso espaço. Estamos de portas abertas todos os dias para você alcançar seus objetivos.</p>
                     
-                    <div class="space-y-6 mt-8">
-                        <div class="flex items-start gap-4">
-                            <div class="bg-brandYellow/10 p-4 rounded-full text-brandYellow">
+                    <div class="space-y-4 mt-8">
+                        <!-- Endereço Transformado em Link Clicável -->
+                        <a href="https://google.com/maps?sca_esv=072bf505c6b5844f&rlz=1C1GCEA_enBR1133BR1133&output=search&q=academia+solicin&source=lnms&fbs=ABzOT_BYhiZpMrUAF0c9tORwPGlsjfkTCQbVbkeDjnTQtijddBji9NlWFbRgtIhh9CBGrAWmUjiua0Spl_M176Gqpy8COGqLyo8PusxDcgb4MSwi1nXUTRSgOcZg0MPz0MQU-Z9W5d3nRApou80b-3HRlHpUsMwJA5l6yROSaR65KvImCkzvyVuNM0tAoA7ParCXUSL5GXQ7v3RDwHZNaMPrzqo5Asl5gg&entry=mc&ved=1t:200715&ictx=111" target="_blank" class="flex items-start gap-4 hover:bg-gray-800 p-3 rounded-xl transition group cursor-pointer block border border-transparent hover:border-gray-700">
+                            <div class="bg-brandYellow/10 p-4 rounded-full text-brandYellow group-hover:bg-brandYellow group-hover:text-black transition">
                                 <i class="fas fa-map-marker-alt text-xl"></i>
                             </div>
                             <div>
-                                <h4 class="text-white font-bold text-lg">Endereço</h4>
+                                <h4 class="text-white font-bold text-lg group-hover:text-brandYellow transition">Endereço</h4>
                                 <p class="text-gray-400">Avenida A, esquina com Rua Dois<br>Severina, Ribeirão Das Neves, 33927-06</p>
                             </div>
-                        </div>
+                        </a>
 
-                        <div class="flex items-start gap-4">
+                        <div class="flex items-start gap-4 p-3">
                             <div class="bg-brandYellow/10 p-4 rounded-full text-brandYellow">
                                 <i class="fas fa-clock text-xl"></i>
                             </div>
@@ -140,7 +165,7 @@
                             </div>
                         </div>
 
-                        <div class="flex items-start gap-4">
+                        <div class="flex items-start gap-4 p-3">
                             <div class="bg-brandYellow/10 p-4 rounded-full text-brandYellow">
                                 <i class="fas fa-phone-alt text-xl"></i>
                             </div>
@@ -149,22 +174,11 @@
                                 <p class="text-gray-400">+55 31 8420-7528</p>
                             </div>
                         </div>
-
-                        <div class="flex items-start gap-4">
-                            <div class="bg-brandYellow/10 p-4 rounded-full text-brandYellow">
-                                <i class="fas fa-envelope text-xl"></i>
-                            </div>
-                            <div>
-                                <h4 class="text-white font-bold text-lg">E-mail</h4>
-                                <p class="text-gray-400">solicin.academia@gmail.com</p>
-                            </div>
-                        </div>
                     </div>
                 </div>
 
                 <!-- Mapa / Área visual ou Formulário -->
                 <div class="bg-black p-8 rounded-2xl border border-gray-800 flex flex-col justify-center items-center text-center">
-                    <!-- Logo atualizada (03.png) -->
                     <img src="03.png" alt="Logo Solicin" class="w-48 mb-6">
                     <h3 class="text-2xl font-bold text-white mb-2">Siga nossas Redes Sociais</h3>
                     <p class="text-gray-400 mb-6">Acompanhe nosso dia a dia, dicas de treino e promoções!</p>
